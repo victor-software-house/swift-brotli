@@ -1,0 +1,4 @@
+module brotli {
+    header "brotli/decode.h"
+    export *
+}
